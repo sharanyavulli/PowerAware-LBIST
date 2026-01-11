@@ -378,11 +378,6 @@ signature_memwb := misr_memwb_sig;
 - **Vulli Sharanya** (B23507)
 
 
-## 📄 License
-
-This project is for academic purposes. See [LICENSE](LICENSE) for details.
-
----
 
 ## 🔗 Additional Resources
 
